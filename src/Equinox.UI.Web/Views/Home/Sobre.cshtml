@@ -1,0 +1,60 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre o Equinox</h1>
+<p class="lead">
+    O Equinox é um projeto de referência em .NET que mostra, na prática, como organizar uma aplicação
+    com arquitetura em camadas, DDD e CQRS. Abaixo estão as principais funcionalidades do site.
+</p>
+
+<div class="row">
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Clientes</h5>
+                <p class="card-text">
+                    Cadastro completo de clientes: listar, ver detalhes, criar, editar e excluir.
+                    Cada operação vira um comando validado, que dispara eventos de domínio e fica
+                    registrada no histórico de alterações (Event Sourcing).
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">API REST</h5>
+                <p class="card-text">
+                    As mesmas operações de clientes ficam disponíveis por uma Web API,
+                    documentada e testável pelo navegador com o Swagger.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Identity</h5>
+                <p class="card-text">
+                    Registro, login e controle de acesso de usuários com ASP.NET Identity.
+                    A área de clientes exige login, e criar, editar ou excluir exigem permissões específicas.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Arquitetura</h5>
+                <p class="card-text">
+                    DDD com camadas bem separadas, CQRS com MediatR, validação com FluentValidation
+                    e persistência com Entity Framework Core.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<a asp-area="" asp-controller="Customer" asp-action="Index" class="btn btn-primary">Ver clientes</a>
+<a asp-area="" asp-controller="Home" asp-action="Index" class="btn btn-secondary">Voltar ao início</a>
